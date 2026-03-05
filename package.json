@@ -1,16 +1,1 @@
-{
-  "scripts": {
-    "start": "npx ts-node src/server.ts"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.9.0",
-    "axios": "^1.8.4",
-    "dotenv": "^16.5.0",
-    "express": "^5.1.0",
-    "zod": "^3.24.3"
-  },
-  "devDependencies": {
-    "@types/express": "^5.0.1",
-    "@types/node": "^22.14.1"
-  }
-}
+{"name": "@iflow-mcp/stitchai-stitch-ai-mcp", "version": "0.1.0", "description": "Stitch AI's MCP Server - Decentralized Knowledge Hub for AI", "main": "build/server.js", "bin": {"iflow-mcp-stitchai-stitch-ai-mcp": "build/server.js"}, "scripts": {"start": "npx ts-node src/server.ts", "build": "tsc", "dev": "ts-node src/server.ts"}, "dependencies": {"@modelcontextprotocol/sdk": "^1.9.0", "axios": "^1.8.4", "dotenv": "^16.5.0", "express": "^5.1.0", "zod": "^3.24.3"}, "devDependencies": {"@types/express": "^5.0.1", "@types/node": "^22.14.1", "typescript": "^5.0.0", "ts-node": "^10.9.0"}, "keywords": ["mcp", "model-context-protocol", "stitch-ai", "memory", "ai"], "author": "StitchAI", "license": "MIT"}
